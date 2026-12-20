@@ -111,4 +111,4 @@ must allow cross-origin GET requests from the game origin for modules and fonts.
 
 ## License
 
-Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
